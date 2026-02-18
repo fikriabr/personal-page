@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --color-white: #faf6f6;
+}
+
+section {
+  @apply bg-white dark:bg-gray-900
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --font-nunito: "Nunito", sans-serif;
+}
+
+html, body {
+  overscroll-behavior: none;
+  scroll-behavior: smooth;
+  @apply font-nunito;
+}
+
+.swiper-pagination {
+  /* Change pagination position */
+  bottom: 0px !important;
+}
