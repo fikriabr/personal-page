@@ -27,23 +27,27 @@ function ProjectSection() {
                 key={p.projectName}
                 className={classNames(
                   'h-74 rounded-lg overflow-clip relative group',
-                  'shadow-lg hover:shadow-2xl bg-gray-800/50 p-2'
+                  'shadow-lg hover:shadow-2xl p-2 '
                 )}
               >
                 <img
                   src={p.screenshot}
-                  className="h-full w-full object-cover object-center opacity-50"
+                  className="h-full w-full object-cover object-center"
                 />
-                <div className="opacity-0 group-hover:opacity-100 absolute top-0 left-0 w-full h-full bg-black/75"></div>
+                <div className="opacity-100 absolute top-0 left-0 w-full h-full bg-black/50 group-hover:bg-black/20"></div>
                 <div
                   className={classNames(
-                    'group-hover:block group-hover:absolute -bottom-full group-hover:bottom-0 group-hover:left-0',
+                    'block absolute bottom-0 left-0',
                     'p-8 transform-gpu duration-150 z-10 text-white w-full h-full',
-                    'group-hover:flex group-hover:flex-col group-hover:justify-end'
+                    'flex flex-col justify-end group-hover:opacity-0'
                   )}
                 >
-                  <div className="text-2xl">{p.projectName}</div>
-                  <div className="text-md pt-4">{p.description}</div>
+                  <div className="text-xl font-bold md:text-2xl">
+                    {p.projectName}
+                  </div>
+                  <div className="block text-xs md:text-md pt-4">
+                    {p.description}
+                  </div>
                 </div>
               </div>
             )
